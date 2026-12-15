@@ -1,1 +1,43 @@
-# Cybersecurity-Journey
+# 🛡️ Cybersecurity & Ethical Hacking Journey
+
+Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student** documenting my daily progress, practical lab write-ups, and custom security scripts as I build my career in **Penetration Testing (Red Team)** and **SOC Operations (Blue Team)**.
+
+![Focus](https://shields.io)
+![OS](https://shields.io)
+![Scripting](https://shields.io)
+
+---
+
+## 🎯 Current Learning Goals
+- Mastering **Networking Fundamentals** & **Linux Command Line**
+- Practicing **Web Application Security** (OWASP Top 10)
+- Building automated reconnaissance tools using **Bash & Python**
+- Documenting every hands-on lab and CTF challenge
+
+---
+
+## 📂 Repository Structure
+- `TryHackMe/` — Step-by-step write-ups and key takeaways from TryHackMe rooms.
+- `OverTheWire-Bandit/` — Solutions and command notes for Linux wargames *(Coming Soon)*.
+- `Custom-Scripts/` — Self-written Bash and Python scripts for network scanning and automation *(Coming Soon)*.
+
+---
+
+## 📊 TryHackMe Progress Tracker
+
+| # | Room Name | Category | Key Tools / Concepts | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 01 | [Offensive Security Intro](./TryHackMe/01-Offensive-Security-Intro.md) | Red Team | `dirb`, Directory Brute-forcing | ✅ Completed |
+| 02 | [Defensive Security Intro](./TryHackMe/02-Defensive-Security-Intro.md) | Blue Team | SIEM Alerts, IP Blocking, SOC | ✅ Completed |
+| 03 | Search Skills | Fundamentals | Google Dorking, OSINT Basics | 🔄 Up Next |
+
+---
+
+## 🚀 Tools & Platforms I Use
+- **Operating System:** Kali Linux
+- **Platforms:** TryHackMe, OverTheWire, PortSwigger Web Security Academy
+- **Tools:** `dirb`, `nmap`, `bash`, `git`
+
+---
+
+> *"Security is a process, not a product."* — Documenting one lab at a time.
