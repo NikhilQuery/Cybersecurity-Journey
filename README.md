@@ -30,7 +30,8 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 01 | [Offensive Security Intro](./TryHackMe/01-Offensive-Security-Intro.md) | Red Team | `dirb`, Directory Brute-forcing | ✅ Completed |
 | 02 | [Defensive Security Intro](./TryHackMe/02-Defensive-Security-Intro.md) | Blue Team | SIEM Alerts, IP Blocking, SOC | ✅ Completed |
 | 03 | [Search Skills](./TryHackMe/03-Search-Skills.md) | Fundamentals | Shodan, VirusTotal, CVE, OSINT | ✅ Completed |
-| 04 | [Linux Fundamentals Part 1](./TryHackMe/04-Linux-Fundamentals-Part-1.md) | Fundamentals | `grep`, `find`, `cat`, Shell Operators| ✅ Completed |
+| 04 | [Linux Fundamentals Part 1](./TryHackMe/04-Linux%20Fundamentals%20Part%201.md) | Fundamentals | `grep`, `find`, `cat`, Shell Operators | ✅ Completed |
+| 05 | [Windows Fundamentals 1](./TryHackMe/05-Windows%20Fundamentals%201.md) | Fundamentals | `lusrmgr.msc`, BitLocker, UAC, Task Manager | ✅ Completed |
 
 ---
 
