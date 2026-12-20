@@ -33,6 +33,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 04 | [Linux Fundamentals Part 1](./TryHackMe/04-Linux%20Fundamentals%20Part%201.md) | Fundamentals | `grep`, `find`, `cat`, Shell Operators | ✅ Completed |
 | 05 | [Windows Fundamentals 1](./TryHackMe/05-Windows%20Fundamentals%201.md) | Fundamentals | `lusrmgr.msc`, BitLocker, UAC, Task Manager | ✅ Completed |
 | 06 | [Windows Fundamentals 2](./TryHackMe/06-Windows-Fundamentals-2.md) | Fundamentals | `msconfig`, `compmgmt.msc`, `resmon.exe`, `ipconfig`, Registry | ✅ Completed |
+| 07 | [Windows Command Line](./TryHackMe/07-Windows-Command-Line.md) | Fundamentals | `systeminfo`, `netstat`, `tasklist`, `taskkill` | ✅ Completed |
 ---
 
 ## 🚀 Tools & Platforms I Use
