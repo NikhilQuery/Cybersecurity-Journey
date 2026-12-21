@@ -34,6 +34,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 05 | [Windows Fundamentals 1](./TryHackMe/05-Windows%20Fundamentals%201.md) | Fundamentals | `lusrmgr.msc`, BitLocker, UAC, Task Manager | ✅ Completed |
 | 06 | [Windows Fundamentals 2](./TryHackMe/06-Windows-Fundamentals-2.md) | Fundamentals | `msconfig`, `compmgmt.msc`, `resmon.exe`, `ipconfig`, Registry | ✅ Completed |
 | 07 | [Windows Command Line](./TryHackMe/07-Windows-Command-Line.md) | Fundamentals | `systeminfo`, `netstat`, `tasklist`, `taskkill` | ✅ Completed |
+| 08 | [Networking Concepts](./TryHackMe/08-Networking-Concepts.md) | Fundamentals | OSI, TCP/IP, TCP Handshake, `telnet` | ✅ Completed |
 ---
 
 ## 🚀 Tools & Platforms I Use
