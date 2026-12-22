@@ -35,6 +35,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 06 | [Windows Fundamentals 2](./TryHackMe/06-Windows-Fundamentals-2.md) | Fundamentals | `msconfig`, `compmgmt.msc`, `resmon.exe`, `ipconfig`, Registry | ✅ Completed |
 | 07 | [Windows Command Line](./TryHackMe/07-Windows-Command-Line.md) | Fundamentals | `systeminfo`, `netstat`, `tasklist`, `taskkill` | ✅ Completed |
 | 08 | [Networking Concepts](./TryHackMe/08-Networking-Concepts.md) | Fundamentals | OSI, TCP/IP, TCP Handshake, `telnet` | ✅ Completed |
+| 09 | [What is Networking?](./TryHackMe/09-What-is-Networking.md) | Fundamentals | IP, MAC, MAC Spoofing, `ping`, ICMP | ✅ Completed |
 ---
 
 ## 🚀 Tools & Platforms I Use
