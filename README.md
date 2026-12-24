@@ -37,6 +37,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 08 | [Networking Concepts](./TryHackMe/08-Networking-Concepts.md) | Fundamentals | OSI, TCP/IP, TCP Handshake, `telnet` | ✅ Completed |
 | 09 | [What is Networking?](./TryHackMe/09-What-is-Networking.md) | Fundamentals | IP, MAC, MAC Spoofing, `ping`, ICMP | ✅ Completed |
 | 10 | [Intro to Endpoint Security](./TryHackMe/10-Intro-to-Endpoint-Security.md) | Blue Team | Sysinternals, Sysmon, OSQuery, Wazuh | ✅ Completed |
+| 11 | [Intro to Logs](./TryHackMe/11-Intro-to-Logs.md) | Blue Team | `rsyslog`, `logrotate`, Log Parsing, Enrichment | ✅ Completed |
 ---
 
 ## 🚀 Tools & Platforms I Use
