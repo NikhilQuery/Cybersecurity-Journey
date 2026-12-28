@@ -39,6 +39,8 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 10 | [Intro to Endpoint Security](./TryHackMe/10-Intro-to-Endpoint-Security.md) | Blue Team | Sysinternals, Sysmon, OSQuery, Wazuh | ✅ Completed |
 | 11 | [Intro to Logs](./TryHackMe/11-Intro-to-Logs.md) | Blue Team | `rsyslog`, `logrotate`, Log Parsing, Enrichment | ✅ Completed |
 | 12 | [Pyramid Of Pain](./TryHackMe/12-Pyramid-Of-Pain.md) | Blue Team | IoCs, Fuzzy Hashing, ANY.RUN, MITRE ATT&CK | ✅ Completed |
+| 13 | [Linux CLI - Shells Bells](./TryHackMe/13-Linux-CLI-Shells-Bells.md) | Blue Team | `ls -la`, `grep`, `find`, `history` | ✅ Completed |
+
 ---
 
 ## 🚀 Tools & Platforms I Use
