@@ -1,6 +1,6 @@
 # 🛡️ Cybersecurity & Ethical Hacking Journey
 
-Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student** documenting my daily progress, practical lab write-ups, and custom security scripts as I build my career in **Penetration Testing (Red Team)** and **SOC Operations (Blue Team)**.
+Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student** documenting my daily progress, practical lab write-ups, and custom security scripts as I build my career in **SOC Operations (Blue Team)**.
 
 ![Focus](https://shields.io)
 ![OS](https://shields.io)
@@ -18,7 +18,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 
 ## 📂 Repository Structure
 - `TryHackMe/` — Step-by-step write-ups and key takeaways from TryHackMe rooms.
-- `OverTheWire-Bandit/` — Solutions and command notes for Linux wargames *(Coming Soon)*.
+- `OverTheWire-Bandit/` — Solutions and command notes for Linux wargames.
 - `Custom-Scripts/` — Self-written Bash and Python scripts for network scanning and automation *(Coming Soon)*.
 
 ---
@@ -40,6 +40,17 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 11 | [Intro to Logs](./TryHackMe/11-Intro-to-Logs.md) | Blue Team | `rsyslog`, `logrotate`, Log Parsing, Enrichment | ✅ Completed |
 | 12 | [Pyramid Of Pain](./TryHackMe/12-Pyramid-Of-Pain.md) | Blue Team | IoCs, Fuzzy Hashing, ANY.RUN, MITRE ATT&CK | ✅ Completed |
 | 13 | [Linux CLI - Shells Bells](./TryHackMe/13-Linux-CLI-Shells-Bells.md) | Blue Team | `ls -la`, `grep`, `find`, `history` | ✅ Completed |
+
+---
+
+## 🐧 OverTheWire Bandit Progress
+
+| Level | Topic | Key Commands | Status |
+| :--- | :--- | :--- | :--- |
+| [0 → 1](OverTheWire-Bandit/Level-00-to-01-SSH-Basics.md) | SSH basics | `ssh`, `ls`, `cat` | ✅ Completed |
+| [1 → 2](OverTheWire-Bandit/Level-01-to-02-Dashed-Filenames.md) | Dashed filenames | `cat`, `./` | ✅ Completed |
+| [2 → 3](OverTheWire-Bandit/Level-02-to-03-Spaces-in-Filenames.md) | Spaces in filenames | quotes, `\` | ✅ Completed |
+| [3 → 4](OverTheWire-Bandit/Level-03-to-04-Hidden-Files.md) | Hidden files | `cd`, `ls -a` | ✅ Completed |
 
 ---
 
