@@ -1,4 +1,4 @@
-# 🛡️ Cybersecurity & Ethical Hacking Journey
+# 🛡️ Cybersecurity & SOC Analyst Journey
 
 Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student** documenting my daily progress, practical lab write-ups, and custom security scripts as I build my career in **SOC Operations (Blue Team)**.
 
@@ -52,6 +52,8 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | [1 → 2](OverTheWire-Bandit/Level-01-to-02-Dashed-Filenames.md) | Dashed filenames | `cat`, `./` | ✅ Completed |
 | [2 → 3](OverTheWire-Bandit/Level-02-to-03-Spaces-in-Filenames.md) | Spaces in filenames | quotes, `\` | ✅ Completed |
 | [3 → 4](OverTheWire-Bandit/Level-03-to-04-Hidden-Files.md) | Hidden files | `cd`, `ls -a` | ✅ Completed |
+| [4 → 5](OverTheWire-Bandit/Level-04-to-05-File-Types.md) | File types | `file`, `./` | ✅ Completed |
+| [5 → 6](OverTheWire-Bandit/Level-05-to-06-Find-Command.md) | Searching files | `find` | ✅ Completed |
 
 ---
 
