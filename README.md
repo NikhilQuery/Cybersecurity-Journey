@@ -40,6 +40,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 11 | [Intro to Logs](./TryHackMe/11-Intro-to-Logs.md) | Blue Team | `rsyslog`, `logrotate`, Log Parsing, Enrichment | ✅ Completed |
 | 12 | [Pyramid Of Pain](./TryHackMe/12-Pyramid-Of-Pain.md) | Blue Team | IoCs, Fuzzy Hashing, ANY.RUN, MITRE ATT&CK | ✅ Completed |
 | 13 | [Linux CLI - Shells Bells](./TryHackMe/13-Linux-CLI-Shells-Bells.md) | Blue Team | `ls -la`, `grep`, `find`, `history` | ✅ Completed |
+| 14 | [Intro to LAN](./TryHackMe/14-Intro-to-LAN.md) | Fundamentals | LAN Topologies, Subnetting, ARP, DHCP | ✅ Completed |
 
 ---
 
