@@ -41,6 +41,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 12 | [Pyramid Of Pain](./TryHackMe/12-Pyramid-Of-Pain.md) | Blue Team | IoCs, Fuzzy Hashing, ANY.RUN, MITRE ATT&CK | ✅ Completed |
 | 13 | [Linux CLI - Shells Bells](./TryHackMe/13-Linux-CLI-Shells-Bells.md) | Blue Team | `ls -la`, `grep`, `find`, `history` | ✅ Completed |
 | 14 | [Intro to LAN](./TryHackMe/14-Intro-to-LAN.md) | Fundamentals | LAN Topologies, Subnetting, ARP, DHCP | ✅ Completed |
+| 15 | [Linux Strength Training](./TryHackMe/15-Linux-Strength-Training.md) | Fundamentals | `find`, `john`, `base64`, `gpg`, `mysql`, `sudo` | ✅ Completed |
 
 ---
 
