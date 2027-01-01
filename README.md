@@ -42,7 +42,7 @@ Welcome to my cybersecurity learning repository! I am a **BCA 1st Year student**
 | 13 | [Linux CLI - Shells Bells](./TryHackMe/13-Linux-CLI-Shells-Bells.md) | Blue Team | `ls -la`, `grep`, `find`, `history` | ✅ Completed |
 | 14 | [Intro to LAN](./TryHackMe/14-Intro-to-LAN.md) | Fundamentals | LAN Topologies, Subnetting, ARP, DHCP | ✅ Completed |
 | 15 | [Linux Strength Training](./TryHackMe/15-Linux-Strength-Training.md) | Fundamentals | `find`, `john`, `base64`, `gpg`, `mysql`, `sudo` | ✅ Completed |
-
+| 16 | [DNS in Detail](./TryHackMe/16-DNS-in-Detail.md) | Fundamentals | DNS Records, Resolution Flow, TTL, SPF/DMARC | ✅ Completed |
 ---
 
 ## 🐧 OverTheWire Bandit Progress
